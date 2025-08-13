@@ -1,0 +1,36 @@
+[
+    {
+      "social":"./images/icon-facebook.svg",
+       "year":1987,
+       "day":12,
+       "icon":"./images/icon-up.svg",
+       "follows":"followers"
+
+
+    },
+    {
+      "social":"./images/icon-twitter.svg",
+       "year":1044,
+       "day": 99,
+       "icon":"./images/icon-up.svg",
+       "follows":"followers"
+
+    },
+    {
+      "social":"./images/icon-instagram.svg",
+       "year":11,
+       "day":1099,
+       "icon":"./images/icon-up.svg",
+       "follows":"followers"
+
+    },
+    {
+      "social":"./images/icon-youtube.svg",
+       "year":8239,
+       "day":144,
+       "icon":"./images/icon-down.svg",
+       "follows":"subscribers"
+
+    }
+    
+]
